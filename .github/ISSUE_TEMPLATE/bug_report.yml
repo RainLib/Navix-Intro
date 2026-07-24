@@ -1,0 +1,76 @@
+name: Bug report
+description: Tell us about reproducible NaviX behavior that is not working as expected.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve NaviX. Do not include license keys, payment data, email addresses, device identifiers, or other secrets.
+  - type: input
+    id: version
+    attributes:
+      label: NaviX version
+      placeholder: e.g. 0.8.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system
+      placeholder: e.g. macOS 15.5, Apple silicon
+    validations:
+      required: true
+  - type: input
+    id: application
+    attributes:
+      label: Affected application
+      placeholder: e.g. Safari 19, Finder, or all applications
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give us the smallest reliable sequence that demonstrates the problem.
+      placeholder: |
+        1. Open …
+        2. Press …
+        3. Observe …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: NaviX mode
+      options:
+        - Labels
+        - Search
+        - Scroll
+        - Universal Grid
+        - App wheel
+        - Settings or activation
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed license keys, payment data, personal information, and other secrets.
+          required: true
+
