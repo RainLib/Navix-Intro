@@ -11,7 +11,7 @@
 - Bắt đầu khi kích hoạt trực tuyến lần đầu trên máy Mac này
 - Mua một lần sau khi dùng thử
 
-[Tải bản mới nhất](https://github.com/RainLib/NaviX/releases/latest) · [Mở trang sản phẩm](https://navix-keyboard.houshuai0816.chatgpt.site)
+[Tải bản mới nhất](https://navix.rainlib.com/download) · [Mở trang sản phẩm](https://navix.rainlib.com)
 
 ## Lệnh đầu tiên
 

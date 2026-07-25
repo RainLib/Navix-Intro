@@ -11,7 +11,7 @@
 - Bermula pada pengaktifan dalam talian pertama di Mac ini
 - Beli sekali selepas percubaan
 
-[Muat turun keluaran terkini](https://github.com/RainLib/NaviX/releases/latest) · [Buka laman produk](https://navix-keyboard.houshuai0816.chatgpt.site)
+[Muat turun keluaran terkini](https://navix.rainlib.com/download) · [Buka laman produk](https://navix.rainlib.com)
 
 ## Arahan pertama
 

@@ -11,7 +11,7 @@
 - この Mac で最初にオンライン認証した時点から開始
 - トライアル後は買い切り
 
-[最新版をダウンロード](https://github.com/RainLib/NaviX/releases/latest) · [製品サイト](https://navix-keyboard.houshuai0816.chatgpt.site)
+[最新版をダウンロード](https://navix.rainlib.com/download) · [製品サイト](https://navix.rainlib.com)
 
 ## 最初の操作
 

@@ -11,7 +11,7 @@
 - The trial begins on the first online activation of the Mac
 - One-time purchase after the trial
 
-[Download the latest release](https://github.com/RainLib/NaviX/releases/latest) · [Open the product website](https://navix-keyboard.houshuai0816.chatgpt.site)
+[Download the latest release](https://navix.rainlib.com/download) · [Open the product website](https://navix.rainlib.com)
 
 ## Your first command
 

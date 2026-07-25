@@ -11,7 +11,7 @@
 - เริ่มเมื่อเปิดใช้งานออนไลน์ครั้งแรกบน Mac เครื่องนี้
 - ซื้อครั้งเดียวหลังทดลอง
 
-[ดาวน์โหลดรุ่นล่าสุด](https://github.com/RainLib/NaviX/releases/latest) · [เปิดเว็บไซต์ผลิตภัณฑ์](https://navix-keyboard.houshuai0816.chatgpt.site)
+[ดาวน์โหลดรุ่นล่าสุด](https://navix.rainlib.com/download) · [เปิดเว็บไซต์ผลิตภัณฑ์](https://navix.rainlib.com)
 
 ## คำสั่งแรก
 

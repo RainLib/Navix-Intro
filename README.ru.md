@@ -11,7 +11,7 @@
 - Начало при первой онлайн-активации на этом Mac
 - Одна покупка после пробного периода
 
-[Скачать последнюю версию](https://github.com/RainLib/NaviX/releases/latest) · [Открыть сайт продукта](https://navix-keyboard.houshuai0816.chatgpt.site)
+[Скачать последнюю версию](https://navix.rainlib.com/download) · [Открыть сайт продукта](https://navix.rainlib.com)
 
 ## Первая команда
 

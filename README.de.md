@@ -11,7 +11,7 @@
 - Beginn bei der ersten Online-Aktivierung auf diesem Mac
 - Einmalkauf nach dem Test
 
-[Neueste Version laden](https://github.com/RainLib/NaviX/releases/latest) · [Produktwebsite öffnen](https://navix-keyboard.houshuai0816.chatgpt.site)
+[Neueste Version laden](https://navix.rainlib.com/download) · [Produktwebsite öffnen](https://navix.rainlib.com)
 
 ## Dein erster Befehl
 

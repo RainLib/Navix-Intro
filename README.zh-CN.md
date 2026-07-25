@@ -11,7 +11,7 @@
 - 当前 Mac 首次联网激活时开始计时
 - 试用结束后可一次性购买
 
-[下载最新版](https://github.com/RainLib/NaviX/releases/latest) · [打开产品官网](https://navix-keyboard.houshuai0816.chatgpt.site)
+[下载最新版](https://navix.rainlib.com/download) · [打开产品官网](https://navix.rainlib.com)
 
 ## 第一次操作
 

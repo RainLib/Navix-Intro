@@ -11,7 +11,7 @@
 - Dimulai saat aktivasi online pertama di Mac ini
 - Beli sekali setelah uji coba
 
-[Unduh rilis terbaru](https://github.com/RainLib/NaviX/releases/latest) · [Buka situs produk](https://navix-keyboard.houshuai0816.chatgpt.site)
+[Unduh rilis terbaru](https://navix.rainlib.com/download) · [Buka situs produk](https://navix.rainlib.com)
 
 ## Perintah pertama
 

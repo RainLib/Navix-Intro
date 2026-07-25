@@ -11,7 +11,7 @@
 - 이 Mac에서 처음 온라인 활성화할 때 시작
 - 체험 후 한 번만 구매
 
-[최신 버전 다운로드](https://github.com/RainLib/NaviX/releases/latest) · [제품 웹사이트](https://navix-keyboard.houshuai0816.chatgpt.site)
+[최신 버전 다운로드](https://navix.rainlib.com/download) · [제품 웹사이트](https://navix.rainlib.com)
 
 ## 첫 명령
 

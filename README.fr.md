@@ -11,7 +11,7 @@
 - Début à la première activation en ligne sur ce Mac
 - Achat unique après l’essai
 
-[Télécharger la dernière version](https://github.com/RainLib/NaviX/releases/latest) · [Ouvrir le site produit](https://navix-keyboard.houshuai0816.chatgpt.site)
+[Télécharger la dernière version](https://navix.rainlib.com/download) · [Ouvrir le site produit](https://navix.rainlib.com)
 
 ## Votre première commande
 

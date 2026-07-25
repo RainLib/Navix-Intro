@@ -11,7 +11,7 @@
 - تبدأ عند أول تفعيل متصل على هذا الـ Mac
 - شراء واحد بعد التجربة
 
-[تنزيل أحدث إصدار](https://github.com/RainLib/NaviX/releases/latest) · [فتح موقع المنتج](https://navix-keyboard.houshuai0816.chatgpt.site)
+[تنزيل أحدث إصدار](https://navix.rainlib.com/download) · [فتح موقع المنتج](https://navix.rainlib.com)
 
 ## أول أمر
 

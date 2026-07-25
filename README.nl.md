@@ -11,7 +11,7 @@
 - Start bij de eerste online activering op deze Mac
 - Eenmalige aankoop na de proef
 
-[Nieuwste versie downloaden](https://github.com/RainLib/NaviX/releases/latest) · [Productwebsite openen](https://navix-keyboard.houshuai0816.chatgpt.site)
+[Nieuwste versie downloaden](https://navix.rainlib.com/download) · [Productwebsite openen](https://navix.rainlib.com)
 
 ## Je eerste opdracht
 
