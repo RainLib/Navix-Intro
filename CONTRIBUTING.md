@@ -11,7 +11,7 @@ Thank you for helping improve NaviX. This public repository is the place for pro
 
 ## Security and billing
 
-Do not disclose security vulnerabilities, license tokens, Stripe data, or private account information in a public issue. Follow the NaviX [security policy](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) for security reports. For private billing or refund requests, use the support channel published on the NaviX product website.
+Do not disclose security vulnerabilities, license tokens, Stripe data, or private account information in a public issue. Follow the NaviX [security policy](SECURITY.md) for security reports. For private billing or refund requests, use the support channel published on the NaviX product website.
 
 ## Repository scope
 

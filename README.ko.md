@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **모든 앱. 하나의 키보드.** NaviX는 macOS용 키보드 우선 탐색 계층입니다. 보이는 컨트롤에 짧은 라벨을 붙이고, 이름으로 검색하고, 중첩 스크롤 영역을 조작하며, 필요한 경우 Universal Grid로 모든 좌표에 도달합니다.
 
@@ -12,6 +16,10 @@
 - 체험 후 한 번만 구매
 
 [최신 버전 다운로드](https://navix.rainlib.com/download) · [제품 웹사이트](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## 첫 명령
 
@@ -43,7 +51,7 @@
 
 NaviX는 macOS Accessibility를 우선 사용하고 가능한 경우 보이는 Chromium 컨트롤을 합칩니다. Mission Control, Dock, 전체 화면 Space, 여러 디스플레이도 지원합니다. 컨트롤이 없으면 Universal Grid가 자동으로 열립니다. 일반 탐색은 Mac 안에서 처리됩니다.
 
-[개인정보](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [보안](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[개인정보](PRIVACY.md) · [보안](SECURITY.md)
 
 ## 이 저장소 소개
 
@@ -53,4 +61,4 @@ Navix-Intro에는 공개 제품 정보, 사용자 안내 및 Issue 템플릿만 
 
 [버그 신고](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [기능 제안](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [모든 Issue 보기](https://github.com/RainLib/NaviX-Intro/issues)
 
-Issue를 열기 전에 [CONTRIBUTING.md](CONTRIBUTING.md)를 읽어 주세요. 보안 취약점은 공개하지 말고 NaviX [보안 정책](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)을 따르세요. macOS 버전은 출시 전 검증 중이며 Windows 버전은 개발 중입니다.
+Issue를 열기 전에 [CONTRIBUTING.md](CONTRIBUTING.md)를 읽어 주세요. 보안 취약점은 공개하지 말고 NaviX [보안 정책](SECURITY.md)을 따르세요. macOS 버전은 출시 전 검증 중이며 Windows 버전은 개발 중입니다.

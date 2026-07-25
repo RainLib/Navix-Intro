@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **Cada aplicación. Un teclado.** NaviX es una capa de navegación keyboard-first para macOS. Convierte controles visibles en etiquetas cortas, busca la interfaz por nombre, dirige regiones de desplazamiento y usa Universal Grid cuando una app no expone controles utilizables.
 
@@ -12,6 +16,10 @@
 - Compra única después de la prueba
 
 [Descargar la última versión](https://navix.rainlib.com/download) · [Abrir el sitio del producto](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## Tu primer comando
 
@@ -43,7 +51,7 @@ Los atajos se pueden cambiar; las combinaciones en conflicto se rechazan.
 
 NaviX prioriza macOS Accessibility y combina controles Chromium visibles. Admite Mission Control, Dock, Spaces a pantalla completa y varios monitores. Si no encuentra controles, Universal Grid se abre automáticamente. La navegación normal se procesa localmente en el Mac.
 
-[Privacidad](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [Seguridad](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[Privacidad](PRIVACY.md) · [Seguridad](SECURITY.md)
 
 ## Acerca de este repositorio
 
@@ -53,4 +61,4 @@ Navix-Intro contiene únicamente información pública del producto, instruccion
 
 [Informar de un error](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Proponer una función](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Ver Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
-Lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir una Issue. No publiques vulnerabilidades; sigue la [política de seguridad](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) de NaviX. La edición macOS está en validación previa al lanzamiento; Windows está en desarrollo.
+Lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir una Issue. No publiques vulnerabilidades; sigue la [política de seguridad](SECURITY.md) de NaviX. La edición macOS está en validación previa al lanzamiento; Windows está en desarrollo.

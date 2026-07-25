@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **Любое приложение. Одна клавиатура.** NaviX — слой навигации keyboard-first для macOS. Он назначает видимым элементам короткие метки, ищет интерфейс по имени, управляет областями прокрутки и включает Universal Grid, когда приложение не предоставляет доступных элементов.
 
@@ -12,6 +16,10 @@
 - Одна покупка после пробного периода
 
 [Скачать последнюю версию](https://navix.rainlib.com/download) · [Открыть сайт продукта](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## Первая команда
 
@@ -43,7 +51,7 @@
 
 NaviX предпочитает macOS Accessibility и объединяет видимые элементы Chromium. Поддерживаются Mission Control, Dock, полноэкранные Spaces и несколько мониторов. Если элементы не найдены, Universal Grid открывается автоматически. Обычная навигация обрабатывается локально на Mac.
 
-[Конфиденциальность](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [Безопасность](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[Конфиденциальность](PRIVACY.md) · [Безопасность](SECURITY.md)
 
 ## Об этом репозитории
 
@@ -53,4 +61,4 @@ Navix-Intro содержит только общедоступную инфор�
 
 [Сообщить об ошибке](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Предложить функцию](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Все Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
-Перед созданием Issue прочитайте [CONTRIBUTING.md](CONTRIBUTING.md). Не публикуйте уязвимости; следуйте [политике безопасности](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) NaviX. Версия macOS проходит проверку перед выпуском; Windows находится в разработке.
+Перед созданием Issue прочитайте [CONTRIBUTING.md](CONTRIBUTING.md). Не публикуйте уязвимости; следуйте [политике безопасности](SECURITY.md) NaviX. Версия macOS проходит проверку перед выпуском; Windows находится в разработке.

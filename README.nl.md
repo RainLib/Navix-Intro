@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **Elke app. Eén toetsenbord.** NaviX is een keyboard-first navigatielaag voor macOS. Het geeft zichtbare bediening korte labels, zoekt interfaces op naam, bestuurt scrollgebieden en gebruikt Universal Grid wanneer een app geen bruikbare bediening aanbiedt.
 
@@ -12,6 +16,10 @@
 - Eenmalige aankoop na de proef
 
 [Nieuwste versie downloaden](https://navix.rainlib.com/download) · [Productwebsite openen](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## Je eerste opdracht
 
@@ -43,7 +51,7 @@ Sneltoetsen zijn aanpasbaar; conflicterende combinaties worden geweigerd.
 
 NaviX gebruikt bij voorkeur macOS Accessibility en voegt zichtbare Chromium-bediening samen. Mission Control, Dock, schermvullende Spaces en meerdere schermen worden ondersteund. Zonder gevonden bediening opent Universal Grid automatisch. Normale navigatie wordt lokaal op de Mac verwerkt.
 
-[Privacy](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [Beveiliging](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[Privacy](PRIVACY.md) · [Beveiliging](SECURITY.md)
 
 ## Over deze repository
 
@@ -53,4 +61,4 @@ Navix-Intro bevat alleen openbare productinformatie, gebruikersinstructies en Is
 
 [Bug melden](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Functie voorstellen](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Alle Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
-Lees [CONTRIBUTING.md](CONTRIBUTING.md) voordat je een Issue opent. Meld kwetsbaarheden niet openbaar; volg het NaviX-[beveiligingsbeleid](https://github.com/RainLib/NaviX/blob/main/SECURITY.md). De macOS-editie wordt vóór release gevalideerd; Windows is in ontwikkeling.
+Lees [CONTRIBUTING.md](CONTRIBUTING.md) voordat je een Issue opent. Meld kwetsbaarheden niet openbaar; volg het NaviX-[beveiligingsbeleid](SECURITY.md). De macOS-editie wordt vóór release gevalideerd; Windows is in ontwikkeling.

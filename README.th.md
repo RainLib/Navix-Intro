@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **ทุกแอป หนึ่งคีย์บอร์ด** NaviX คือระบบนำทางแบบ keyboard-first สำหรับ macOS โดยใส่ป้ายสั้นให้ตัวควบคุมที่มองเห็น ค้นหาอินเทอร์เฟซตามชื่อ ควบคุมพื้นที่เลื่อน และใช้ Universal Grid เมื่อแอปไม่เปิดเผยตัวควบคุม
 
@@ -12,6 +16,10 @@
 - ซื้อครั้งเดียวหลังทดลอง
 
 [ดาวน์โหลดรุ่นล่าสุด](https://navix.rainlib.com/download) · [เปิดเว็บไซต์ผลิตภัณฑ์](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## คำสั่งแรก
 
@@ -43,7 +51,7 @@
 
 NaviX ให้ความสำคัญกับ macOS Accessibility และรวมตัวควบคุม Chromium ที่มองเห็น รองรับ Mission Control, Dock, Space เต็มหน้าจอ และหลายจอ หากไม่พบตัวควบคุม Universal Grid จะเปิดอัตโนมัติ การนำทางปกติประมวลผลใน Mac
 
-[ความเป็นส่วนตัว](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [ความปลอดภัย](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[ความเป็นส่วนตัว](PRIVACY.md) · [ความปลอดภัย](SECURITY.md)
 
 ## เกี่ยวกับคลังนี้
 
@@ -53,4 +61,4 @@ Navix-Intro มีเฉพาะข้อมูลผลิตภัณฑ์�
 
 [รายงานข้อผิดพลาด](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [เสนอฟีเจอร์](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [ดู Issue ทั้งหมด](https://github.com/RainLib/NaviX-Intro/issues)
 
-โปรดอ่าน [CONTRIBUTING.md](CONTRIBUTING.md) ก่อนเปิด Issue อย่ารายงานช่องโหว่ต่อสาธารณะ ให้ทำตาม[นโยบายความปลอดภัย](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)ของ NaviX รุ่น macOS อยู่ระหว่างตรวจสอบก่อนเปิดตัว และรุ่น Windows กำลังพัฒนา
+โปรดอ่าน [CONTRIBUTING.md](CONTRIBUTING.md) ก่อนเปิด Issue อย่ารายงานช่องโหว่ต่อสาธารณะ ให้ทำตาม[นโยบายความปลอดภัย](SECURITY.md)ของ NaviX รุ่น macOS อยู่ระหว่างตรวจสอบก่อนเปิดตัว และรุ่น Windows กำลังพัฒนา

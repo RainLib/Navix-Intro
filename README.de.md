@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **Jede App. Eine Tastatur.** NaviX ist eine tastaturorientierte Navigationsschicht für macOS. Sichtbare Steuerelemente erhalten kurze Labels; Oberflächen lassen sich nach Namen durchsuchen, Scrollbereiche direkt steuern und mit Universal Grid auch ohne semantische Elemente bedienen.
 
@@ -12,6 +16,10 @@
 - Einmalkauf nach dem Test
 
 [Neueste Version laden](https://navix.rainlib.com/download) · [Produktwebsite öffnen](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## Dein erster Befehl
 
@@ -43,7 +51,7 @@ Kürzel sind in den Einstellungen änderbar; Konflikte werden abgelehnt.
 
 NaviX bevorzugt macOS Accessibility und verbindet sichtbare Chromium-Elemente. Mission Control, Dock, Vollbild-Spaces und mehrere Displays werden unterstützt. Ohne erkannte Elemente öffnet Universal Grid automatisch. Normale Navigation wird lokal auf dem Mac verarbeitet.
 
-[Datenschutz](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [Sicherheit](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[Datenschutz](PRIVACY.md) · [Sicherheit](SECURITY.md)
 
 ## Über dieses Repository
 
@@ -53,4 +61,4 @@ Navix-Intro enthält ausschließlich öffentliche Produktinformationen, Bedienun
 
 [Fehler melden](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Funktion vorschlagen](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Alle Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
-Bitte vor dem Erstellen eines Issues [CONTRIBUTING.md](CONTRIBUTING.md) lesen. Sicherheitslücken nicht öffentlich melden, sondern die NaviX-[Sicherheitsrichtlinie](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) befolgen. Die macOS-Version befindet sich in der Validierung vor Veröffentlichung; Windows ist in Entwicklung.
+Bitte vor dem Erstellen eines Issues [CONTRIBUTING.md](CONTRIBUTING.md) lesen. Sicherheitslücken nicht öffentlich melden, sondern die NaviX-[Sicherheitsrichtlinie](SECURITY.md) befolgen. Die macOS-Version befindet sich in der Validierung vor Veröffentlichung; Windows ist in Entwicklung.

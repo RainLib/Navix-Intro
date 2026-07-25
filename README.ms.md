@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **Setiap aplikasi. Satu papan kekunci.** NaviX ialah lapisan navigasi keyboard-first untuk macOS. Ia memberi label ringkas pada kawalan terlihat, mencari antara muka mengikut nama, mengawal kawasan tatal, dan menggunakan Universal Grid apabila aplikasi tidak mendedahkan kawalan.
 
@@ -12,6 +16,10 @@
 - Beli sekali selepas percubaan
 
 [Muat turun keluaran terkini](https://navix.rainlib.com/download) · [Buka laman produk](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## Arahan pertama
 
@@ -43,7 +51,7 @@ Pintasan boleh diubah dalam Tetapan dan kombinasi yang bertindih akan ditolak.
 
 NaviX mengutamakan macOS Accessibility dan menggabungkan kawalan Chromium yang terlihat. Mission Control, Dock, Space skrin penuh dan berbilang paparan disokong. Jika tiada kawalan aplikasi, Universal Grid dibuka secara automatik. Navigasi biasa diproses secara lokal pada Mac.
 
-[Privasi](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [Keselamatan](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[Privasi](PRIVACY.md) · [Keselamatan](SECURITY.md)
 
 ## Tentang repositori ini
 
@@ -53,4 +61,4 @@ Navix-Intro hanya mengandungi maklumat produk awam, arahan pengguna dan templat 
 
 [Laporkan pepijat](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Cadangkan ciri](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Lihat semua Issue](https://github.com/RainLib/NaviX-Intro/issues)
 
-Baca [CONTRIBUTING.md](CONTRIBUTING.md) sebelum membuka Issue. Jangan laporkan kelemahan keselamatan secara awam; ikut [dasar keselamatan](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) NaviX. Edisi macOS sedang melalui pengesahan pra-keluaran; edisi Windows sedang dibangunkan.
+Baca [CONTRIBUTING.md](CONTRIBUTING.md) sebelum membuka Issue. Jangan laporkan kelemahan keselamatan secara awam; ikut [dasar keselamatan](SECURITY.md) NaviX. Edisi macOS sedang melalui pengesahan pra-keluaran; edisi Windows sedang dibangunkan.

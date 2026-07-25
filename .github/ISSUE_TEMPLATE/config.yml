@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security report
-    url: https://github.com/RainLib/NaviX/blob/main/SECURITY.md
+    url: https://github.com/RainLib/NaviX-Intro/security/advisories/new
     about: Do not disclose vulnerabilities or secrets in a public issue.
   - name: NaviX releases
     url: https://navix.rainlib.com/download

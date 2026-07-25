@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **Chaque app. Un clavier.** NaviX est une couche de navigation orientée clavier pour macOS. Elle transforme les contrôles visibles en libellés courts, recherche une interface par nom, pilote les zones de défilement et utilise Universal Grid lorsque l’app ne fournit aucun contrôle exploitable.
 
@@ -12,6 +16,10 @@
 - Achat unique après l’essai
 
 [Télécharger la dernière version](https://navix.rainlib.com/download) · [Ouvrir le site produit](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## Votre première commande
 
@@ -43,7 +51,7 @@ Les raccourcis sont personnalisables; les conflits sont refusés.
 
 NaviX privilégie macOS Accessibility et fusionne les contrôles Chromium visibles. Mission Control, Dock, Spaces plein écran et plusieurs écrans sont pris en charge. Sans contrôle détecté, Universal Grid s’ouvre automatiquement. La navigation normale est traitée localement sur le Mac.
 
-[Confidentialité](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [Sécurité](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[Confidentialité](PRIVACY.md) · [Sécurité](SECURITY.md)
 
 ## À propos de ce dépôt
 
@@ -53,4 +61,4 @@ Navix-Intro contient uniquement les informations produit publiques, les instruct
 
 [Signaler un bug](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Proposer une fonction](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Voir les Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
-Lisez [CONTRIBUTING.md](CONTRIBUTING.md) avant de créer une Issue. Ne publiez pas de vulnérabilité; suivez la [politique de sécurité](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) de NaviX. L’édition macOS est en validation avant sortie; Windows est en développement.
+Lisez [CONTRIBUTING.md](CONTRIBUTING.md) avant de créer une Issue. Ne publiez pas de vulnérabilité; suivez la [politique de sécurité](SECURITY.md) de NaviX. L’édition macOS est en validation avant sortie; Windows est en développement.

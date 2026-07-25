@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **Setiap aplikasi. Satu keyboard.** NaviX adalah lapisan navigasi keyboard-first untuk macOS. Kontrol yang terlihat diberi label singkat, antarmuka dapat dicari berdasarkan nama, area scroll dapat dikendalikan, dan Universal Grid menjangkau koordinat apa pun saat kontrol tidak tersedia.
 
@@ -12,6 +16,10 @@
 - Beli sekali setelah uji coba
 
 [Unduh rilis terbaru](https://navix.rainlib.com/download) · [Buka situs produk](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## Perintah pertama
 
@@ -43,7 +51,7 @@ Pintasan dapat diubah di Pengaturan dan kombinasi yang bentrok akan ditolak.
 
 NaviX mengutamakan macOS Accessibility dan menggabungkan kontrol Chromium yang terlihat. Mission Control, Dock, Space layar penuh, dan beberapa layar didukung. Jika kontrol aplikasi tidak ditemukan, Universal Grid terbuka otomatis. Navigasi normal diproses secara lokal di Mac.
 
-[Privasi](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [Keamanan](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[Privasi](PRIVACY.md) · [Keamanan](SECURITY.md)
 
 ## Tentang repositori ini
 
@@ -53,4 +61,4 @@ Navix-Intro hanya berisi informasi produk publik, petunjuk pengguna, dan templat
 
 [Laporkan bug](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Usulkan fitur](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Lihat semua Issue](https://github.com/RainLib/NaviX-Intro/issues)
 
-Baca [CONTRIBUTING.md](CONTRIBUTING.md) sebelum membuka Issue. Jangan laporkan kerentanan secara publik; ikuti [kebijakan keamanan](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) NaviX. Edisi macOS sedang divalidasi sebelum rilis; edisi Windows sedang dikembangkan.
+Baca [CONTRIBUTING.md](CONTRIBUTING.md) sebelum membuka Issue. Jangan laporkan kerentanan secara publik; ikuti [kebijakan keamanan](SECURITY.md) NaviX. Edisi macOS sedang divalidasi sebelum rilis; edisi Windows sedang dikembangkan.

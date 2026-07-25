@@ -1,4 +1,8 @@
-# NaviX
+<p align="center">
+  <img src="assets/navix-icon.png" alt="NaviX logo" width="112" />
+</p>
+
+<h1 align="center">NaviX</h1>
 
 **Mọi ứng dụng. Một bàn phím.** NaviX là lớp điều hướng keyboard-first cho macOS. Nó gắn nhãn ngắn lên điều khiển đang thấy, tìm giao diện theo tên, điều khiển vùng cuộn và dùng Universal Grid khi ứng dụng không cung cấp điều khiển.
 
@@ -12,6 +16,10 @@
 - Mua một lần sau khi dùng thử
 
 [Tải bản mới nhất](https://navix.rainlib.com/download) · [Mở trang sản phẩm](https://navix.rainlib.com)
+
+<p align="center">
+  <img src="assets/demos/labels.webp" alt="NaviX Labels demo" width="960" />
+</p>
 
 ## Lệnh đầu tiên
 
@@ -43,7 +51,7 @@ Có thể đổi phím tắt trong Cài đặt; tổ hợp xung đột sẽ bị
 
 NaviX ưu tiên macOS Accessibility và kết hợp điều khiển Chromium đang thấy. Mission Control, Dock, Space toàn màn hình và nhiều màn hình đều được hỗ trợ. Nếu không tìm thấy điều khiển, Universal Grid tự mở. Điều hướng thường được xử lý cục bộ trên Mac.
 
-[Riêng tư](https://github.com/RainLib/NaviX/blob/main/PRIVACY.md) · [Bảo mật](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)
+[Riêng tư](PRIVACY.md) · [Bảo mật](SECURITY.md)
 
 ## Về kho mã này
 
@@ -53,4 +61,4 @@ Navix-Intro chỉ chứa thông tin sản phẩm công khai, hướng dẫn ngư
 
 [Báo lỗi](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Đề xuất tính năng](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Xem mọi Issue](https://github.com/RainLib/NaviX-Intro/issues)
 
-Hãy đọc [CONTRIBUTING.md](CONTRIBUTING.md) trước khi mở Issue. Không báo lỗ hổng công khai; hãy theo [chính sách bảo mật](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) của NaviX. Bản macOS đang được xác minh trước khi phát hành; bản Windows đang phát triển.
+Hãy đọc [CONTRIBUTING.md](CONTRIBUTING.md) trước khi mở Issue. Không báo lỗ hổng công khai; hãy theo [chính sách bảo mật](SECURITY.md) của NaviX. Bản macOS đang được xác minh trước khi phát hành; bản Windows đang phát triển.
