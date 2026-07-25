@@ -51,6 +51,6 @@ Navix-Intro มีเฉพาะข้อมูลผลิตภัณฑ์�
 
 ## ข้อเสนอแนะ
 
-[รายงานข้อผิดพลาด](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [เสนอฟีเจอร์](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [ดู Issue ทั้งหมด](https://github.com/RainLib/Navix-Intro/issues)
+[รายงานข้อผิดพลาด](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [เสนอฟีเจอร์](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [ดู Issue ทั้งหมด](https://github.com/RainLib/NaviX-Intro/issues)
 
 โปรดอ่าน [CONTRIBUTING.md](CONTRIBUTING.md) ก่อนเปิด Issue อย่ารายงานช่องโหว่ต่อสาธารณะ ให้ทำตาม[นโยบายความปลอดภัย](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)ของ NaviX รุ่น macOS อยู่ระหว่างตรวจสอบก่อนเปิดตัว และรุ่น Windows กำลังพัฒนา

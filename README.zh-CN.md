@@ -51,6 +51,6 @@ Navix-Intro 只包含公开的产品介绍、用户操作说明和社区 Issue �
 
 ## 反馈与建议
 
-[提交错误报告](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [提出功能建议](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [查看全部 Issues](https://github.com/RainLib/Navix-Intro/issues)
+[提交错误报告](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [提出功能建议](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [查看全部 Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
 提交前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。请勿在公开 Issue 中报告安全漏洞，请按照 NaviX 的[安全策略](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)提交。macOS 版本目前处于发布前验证阶段，Windows 版本正在开发。

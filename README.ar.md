@@ -51,6 +51,6 @@
 
 ## الملاحظات
 
-[الإبلاغ عن خطأ](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [اقتراح ميزة](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [عرض كل Issues](https://github.com/RainLib/Navix-Intro/issues)
+[الإبلاغ عن خطأ](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [اقتراح ميزة](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [عرض كل Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
 اقرأ [CONTRIBUTING.md](CONTRIBUTING.md) قبل فتح Issue. لا تنشر الثغرات الأمنية، واتبع [سياسة أمان NaviX](https://github.com/RainLib/NaviX/blob/main/SECURITY.md). إصدار macOS قيد التحقق قبل الإطلاق، وإصدار Windows قيد التطوير.

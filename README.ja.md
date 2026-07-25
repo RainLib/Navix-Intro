@@ -51,6 +51,6 @@ Navix-Intro には、公開製品情報、ユーザー向け操作説明、Issue
 
 ## フィードバック
 
-[不具合を報告](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [機能を提案](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [Issue 一覧](https://github.com/RainLib/Navix-Intro/issues)
+[不具合を報告](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [機能を提案](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Issue 一覧](https://github.com/RainLib/NaviX-Intro/issues)
 
 Issue を作成する前に [CONTRIBUTING.md](CONTRIBUTING.md) をお読みください。脆弱性は公開せず、NaviX の[セキュリティポリシー](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)に従ってください。macOS 版はリリース前検証中、Windows 版は開発中です。

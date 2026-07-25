@@ -51,6 +51,6 @@ Navix-Intro содержит только общедоступную инфор�
 
 ## Обратная связь
 
-[Сообщить об ошибке](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [Предложить функцию](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [Все Issues](https://github.com/RainLib/Navix-Intro/issues)
+[Сообщить об ошибке](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Предложить функцию](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Все Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
 Перед созданием Issue прочитайте [CONTRIBUTING.md](CONTRIBUTING.md). Не публикуйте уязвимости; следуйте [политике безопасности](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) NaviX. Версия macOS проходит проверку перед выпуском; Windows находится в разработке.

@@ -51,6 +51,6 @@ Navix-Intro chỉ chứa thông tin sản phẩm công khai, hướng dẫn ngư
 
 ## Phản hồi
 
-[Báo lỗi](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [Đề xuất tính năng](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [Xem mọi Issue](https://github.com/RainLib/Navix-Intro/issues)
+[Báo lỗi](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Đề xuất tính năng](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Xem mọi Issue](https://github.com/RainLib/NaviX-Intro/issues)
 
 Hãy đọc [CONTRIBUTING.md](CONTRIBUTING.md) trước khi mở Issue. Không báo lỗ hổng công khai; hãy theo [chính sách bảo mật](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) của NaviX. Bản macOS đang được xác minh trước khi phát hành; bản Windows đang phát triển.

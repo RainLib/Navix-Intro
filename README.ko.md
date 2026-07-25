@@ -51,6 +51,6 @@ Navix-Intro에는 공개 제품 정보, 사용자 안내 및 Issue 템플릿만 
 
 ## 피드백
 
-[버그 신고](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [기능 제안](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [모든 Issue 보기](https://github.com/RainLib/Navix-Intro/issues)
+[버그 신고](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [기능 제안](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [모든 Issue 보기](https://github.com/RainLib/NaviX-Intro/issues)
 
 Issue를 열기 전에 [CONTRIBUTING.md](CONTRIBUTING.md)를 읽어 주세요. 보안 취약점은 공개하지 말고 NaviX [보안 정책](https://github.com/RainLib/NaviX/blob/main/SECURITY.md)을 따르세요. macOS 버전은 출시 전 검증 중이며 Windows 버전은 개발 중입니다.

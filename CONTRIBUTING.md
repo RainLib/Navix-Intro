@@ -4,7 +4,7 @@ Thank you for helping improve NaviX. This public repository is the place for pro
 
 ## Before opening an issue
 
-1. Search [existing issues](https://github.com/RainLib/Navix-Intro/issues) to avoid duplicates.
+1. Search [existing issues](https://github.com/RainLib/NaviX-Intro/issues) to avoid duplicates.
 2. Use the bug report or feature request form and complete every required field.
 3. Remove license keys, purchase details, email addresses, device identifiers, logs containing personal data, and other secrets.
 4. Include the NaviX version, macOS version, affected application, expected result, and actual result when reporting a bug.

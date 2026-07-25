@@ -51,7 +51,7 @@ Navix-Intro contains only public product information, user instructions, and com
 
 ## Feedback
 
-[Report a bug](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [View all issues](https://github.com/RainLib/Navix-Intro/issues)
+[Report a bug](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [View all issues](https://github.com/RainLib/NaviX-Intro/issues)
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue. Do not report security vulnerabilities in public issues; follow the NaviX [security policy](https://github.com/RainLib/NaviX/blob/main/SECURITY.md).
 

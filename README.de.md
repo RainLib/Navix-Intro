@@ -51,6 +51,6 @@ Navix-Intro enthält ausschließlich öffentliche Produktinformationen, Bedienun
 
 ## Feedback
 
-[Fehler melden](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [Funktion vorschlagen](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [Alle Issues](https://github.com/RainLib/Navix-Intro/issues)
+[Fehler melden](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Funktion vorschlagen](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Alle Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
 Bitte vor dem Erstellen eines Issues [CONTRIBUTING.md](CONTRIBUTING.md) lesen. Sicherheitslücken nicht öffentlich melden, sondern die NaviX-[Sicherheitsrichtlinie](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) befolgen. Die macOS-Version befindet sich in der Validierung vor Veröffentlichung; Windows ist in Entwicklung.

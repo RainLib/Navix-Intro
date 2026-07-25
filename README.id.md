@@ -51,6 +51,6 @@ Navix-Intro hanya berisi informasi produk publik, petunjuk pengguna, dan templat
 
 ## Masukan
 
-[Laporkan bug](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [Usulkan fitur](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [Lihat semua Issue](https://github.com/RainLib/Navix-Intro/issues)
+[Laporkan bug](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Usulkan fitur](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Lihat semua Issue](https://github.com/RainLib/NaviX-Intro/issues)
 
 Baca [CONTRIBUTING.md](CONTRIBUTING.md) sebelum membuka Issue. Jangan laporkan kerentanan secara publik; ikuti [kebijakan keamanan](https://github.com/RainLib/NaviX/blob/main/SECURITY.md) NaviX. Edisi macOS sedang divalidasi sebelum rilis; edisi Windows sedang dikembangkan.

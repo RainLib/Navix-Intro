@@ -51,6 +51,6 @@ Navix-Intro bevat alleen openbare productinformatie, gebruikersinstructies en Is
 
 ## Feedback
 
-[Bug melden](https://github.com/RainLib/Navix-Intro/issues/new?template=bug_report.yml) · [Functie voorstellen](https://github.com/RainLib/Navix-Intro/issues/new?template=feature_request.yml) · [Alle Issues](https://github.com/RainLib/Navix-Intro/issues)
+[Bug melden](https://github.com/RainLib/NaviX-Intro/issues/new?template=bug_report.yml) · [Functie voorstellen](https://github.com/RainLib/NaviX-Intro/issues/new?template=feature_request.yml) · [Alle Issues](https://github.com/RainLib/NaviX-Intro/issues)
 
 Lees [CONTRIBUTING.md](CONTRIBUTING.md) voordat je een Issue opent. Meld kwetsbaarheden niet openbaar; volg het NaviX-[beveiligingsbeleid](https://github.com/RainLib/NaviX/blob/main/SECURITY.md). De macOS-editie wordt vóór release gevalideerd; Windows is in ontwikkeling.
